@@ -1,0 +1,52 @@
+# ============================
+# PYTHON
+# ============================
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Arquivos compilados
+*.so
+
+# Ambientes virtuais
+env/
+venv/
+ENV/
+*.env
+*.venv
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.cache
+
+# Logs
+*.log
+logs/
+*.out
+
+# Arquivos de testes
+.coverage
+coverage.xml
+htmlcov/
+
+# Arquivos de configuração locais
+*.local
+*.cfg
+*.ini
+
+# Arquivos de banco SQLite (se não quiser subir)
+*.sqlite3
+*.db
+
+# IDEs e editores
+.vscode/
+.idea/
+*.code-workspace
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
